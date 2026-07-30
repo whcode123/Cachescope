@@ -1,0 +1,6 @@
+CacheScope
+Copyright 2026 CacheScope Authors
+
+This product includes only CacheScope-authored source files. The OpenCode
+integration targets OpenCode's public plugin hooks but does not bundle OpenCode
+or any third-party source code.
